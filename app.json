@@ -1,6 +1,6 @@
 {
   "expo": {
-    "name": "BooksLibraryApp",
+    "name": "Books Library",
     "slug": "BooksLibraryApp",
     "version": "1.0.0",
     "orientation": "portrait",
@@ -12,6 +12,8 @@
       "supportsTablet": true
     },
     "android": {
+      "package": "com.ssizza.bookslibraryapp",
+      "versionCode": 1,
       "adaptiveIcon": {
         "backgroundColor": "#E6F4FE",
         "foregroundImage": "./assets/images/android-icon-foreground.png",
@@ -27,6 +29,7 @@
     },
     "plugins": [
       "expo-router",
+      "expo-dev-client",
       [
         "expo-splash-screen",
         {
@@ -43,6 +46,13 @@
     "experiments": {
       "typedRoutes": true,
       "reactCompiler": true
-    }
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "232f13a5-1fb2-4afa-a88c-25b2c65369e1"
+      }
+    },
+    "owner": "ssizza"
   }
 }
